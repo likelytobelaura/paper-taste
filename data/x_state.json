@@ -35,6 +35,7 @@
 "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
 "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
 "https://latent.space/p/ainews-the-no-ai-slop-manifesto/",
+"https://latent.space/p/aisys/",
 "https://latent.space/p/arca/",
 "https://latent.space/p/artcraft/",
 "https://latent.space/p/bfl/",
@@ -59,6 +60,7 @@
 "https://latent.space/p/jev-revolution/",
 "https://latent.space/p/linear-scaling/",
 "https://latent.space/p/naiveai/",
+"https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
 "https://latent.space/p/offline-coding/",
 "https://latent.space/p/one_million_ai_engineer_special_how_stanford_teaches_ai-native_engineering_mihail_eric_monaco/",
 "https://latent.space/p/opus55/",
@@ -78,6 +80,7 @@
 "https://nlp.elvissaravia.com/p/my-top-10-eval-papers-of-2026",
 "https://nlp.elvissaravia.com/p/top-10-rsi-papers-of-2026",
 "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-3bd",
+"https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-476",
 "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-cde",
 "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-d07",
 "https://nlp.elvissaravia.com/p/top-ai-papers-of-the-week-d28",
@@ -110,6 +113,7 @@
 "https://therundownai.beehiiv.com/p/openai-newest-release-lands-to-rough-reviews",
 "https://therundownai.beehiiv.com/p/the-ai-bubble-meets-anthropic-real-numbers",
 "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2",
+"https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai",
 "https://therundownai.beehiiv.com/p/three-xai-founders-want-ai-to-predict-the-future",
 "https://therundownai.beehiiv.com/p/your-ai-cheat-sheet-for-thanksgiving-dinner",
 "https://thesequence.substack.com/p/the-sequence-knowledge-issue-959",
@@ -174,6 +178,7 @@
 "https://www.ai-supremacy.com/p/how-to-build-your-own-equity-research-analyst-with-grok-bot",
 "https://www.ai-supremacy.com/p/how-to-use-claude-ai-for-equity-research-late-2026",
 "https://www.ai-supremacy.com/p/how-to-use-meta-muse-as-your-personal-assisant-november-2026",
+"https://www.ai-supremacy.com/p/is-ai-about-to-make-bitcoin-obsolete-code-red-nsa-anthropic",
 "https://www.ai-supremacy.com/p/is-recursive-self-improvement-the-moat-of-claude-and-anthropic",
 "https://www.ai-supremacy.com/p/leopold-aschenbrenners-2027-anthropic-pitch-situational-awareness-predictions-rsi",
 "https://www.ai-supremacy.com/p/meet-your-overlords-an-introduction-to-the-ai-economy-nvidia",
@@ -201,7 +206,7 @@
 },
 "arxiv:1907.01470": {
 "by": {
-"hn:50777717": 45
+"hn:50777717": 50
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://arxiv.org/abs/1907.01470"
@@ -677,20 +682,6 @@
 "first_seen": "2026-11-12T11:39:15.708214+00:00",
 "url": "https://arxiv.org/abs/2610.21055"
 },
-"arxiv:2610.21375": {
-"by": {
-"hn:50395919": 124
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://arxiv.org/abs/2610.21375"
-},
-"arxiv:2610.21561": {
-"by": {
-"reddit:1xpbrw8": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://arxiv.org/abs/2610.21561"
-},
 "arxiv:2610.22466": {
 "by": {
 "#4861d38cbb": 1109,
@@ -763,13 +754,6 @@
 "first_seen": "2026-11-14T10:46:34.898037+00:00",
 "url": "https://arxiv.org/abs/2611.01815"
 },
-"arxiv:2611.05636": {
-"by": {
-"#d9eb6558e0": 163
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://arxiv.org/abs/2611.05636"
-},
 "arxiv:2611.06687": {
 "by": {
 "#017fd49b99": 108,
@@ -791,13 +775,6 @@
 },
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "http://arxiv.org/abs/2611.07624"
-},
-"arxiv:2611.07854": {
-"by": {
-"#d9eb6558e0": 164
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://arxiv.org/abs/2611.07854"
 },
 "arxiv:2611.08318": {
 "by": {
@@ -858,7 +835,7 @@
 },
 "arxiv:2611.09798": {
 "by": {
-"#d9eb6558e0": 184
+"#d9eb6558e0": 185
 },
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://arxiv.org/abs/2611.09798"
@@ -969,7 +946,7 @@
 },
 "arxiv:2611.15592": {
 "by": {
-"#d9eb6558e0": 146
+"#d9eb6558e0": 156
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://arxiv.org/abs/2611.15592"
@@ -1117,6 +1094,7 @@
 },
 "arxiv:2611.21885": {
 "by": {
+"#d9eb6558e0": 180,
 "hn:50577265": 492,
 "nl:Last Week in AI": 0
 },
@@ -1394,6 +1372,20 @@
 "first_seen": "2026-11-26T12:59:03.082126+00:00",
 "url": "https://arxiv.org/abs/2611.34924"
 },
+"arxiv:2611.36061": {
+"by": {
+"#d9eb6558e0": 135
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://arxiv.org/abs/2611.36061"
+},
+"arxiv:2611.36706": {
+"by": {
+"#d9eb6558e0": 274
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://arxiv.org/abs/2611.36706"
+},
 "arxiv:2611.37942": {
 "by": {
 "#017fd49b99": 461
@@ -1401,12 +1393,26 @@
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://arxiv.org/abs/2611.37942"
 },
+"arxiv:2611.39847": {
+"by": {
+"#017fd49b99": 163
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://arxiv.org/abs/2611.39847"
+},
 "arxiv:2611.40024": {
 "by": {
 "#98fd1b45e0": 230
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://arxiv.org/abs/2611.40024"
+},
+"arxiv:2611.40122": {
+"by": {
+"#017fd49b99": 129
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://arxiv.org/abs/2611.40122"
 },
 "arxiv:2611.41874": {
 "by": {
@@ -1417,7 +1423,7 @@
 },
 "arxiv:2612.02442": {
 "by": {
-"#017fd49b99": 586
+"#017fd49b99": 603
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://arxiv.org/abs/2612.02442"
@@ -1748,7 +1754,8 @@
 },
 "blog:academy.dair.ai/papers/freehand-the-bitter-lesson-comes-to-agent-harnesses-2612.02442": {
 "by": {
-"#017fd49b99": 586
+"#017fd49b99": 603,
+"nl:DAIR.AI": 0
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://academy.dair.ai/papers/freehand-the-bitter-lesson-comes-to-agent-harnesses-2612.02442"
@@ -1813,6 +1820,14 @@
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://academy.dair.ai/papers/language-model-harnesses-can-be-compositional-generalizers-2611.28298"
 },
+"blog:academy.dair.ai/papers/language-models-can-rewrite-their-own-weights-2611.21885": {
+"by": {
+"#d9eb6558e0": 180,
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://academy.dair.ai/papers/language-models-can-rewrite-their-own-weights-2611.21885"
+},
 "blog:academy.dair.ai/papers/learning-from-recurrence-internalizing-depth-induced-preferences-in-looped-langu-2611.33468": {
 "by": {
 "#d9eb6558e0": 181,
@@ -1853,13 +1868,13 @@
 "first_seen": "2026-11-11T11:20:16.613564+00:00",
 "url": "https://academy.dair.ai/papers/longcapharness-capability-guided-auto-harnessing-for-long-context-reasoning-2611.10463"
 },
-"blog:academy.dair.ai/papers/measuring-ai-agents-as-teammates-with-collaborative-intelligence-2611.02633": {
+"blog:academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706": {
 "by": {
-"#d9eb6558e0": 205,
+"#d9eb6558e0": 274,
 "nl:DAIR.AI": 0
 },
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://academy.dair.ai/papers/measuring-ai-agents-as-teammates-with-collaborative-intelligence-2611.02633"
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706"
 },
 "blog:academy.dair.ai/papers/mle-agents-autonomous-ml-engineering-in-large-scale-recommendation-systems-2611.23910": {
 "by": {
@@ -1893,7 +1908,8 @@
 },
 "blog:academy.dair.ai/papers/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509-2611.37942": {
 "by": {
-"#017fd49b99": 461
+"#017fd49b99": 461,
+"nl:DAIR.AI": 0
 },
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://academy.dair.ai/papers/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509-2611.37942"
@@ -1935,13 +1951,6 @@
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://academy.dair.ai/papers/rlef-reinforcement-learning-from-ecosystem-feedback-for-llm-powered-industrial-r-2612.03359"
 },
-"blog:academy.dair.ai/papers/route-to-remember-adaptive-memory-selection-for-llm-agents-2611.05636": {
-"by": {
-"#d9eb6558e0": 163
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://academy.dair.ai/papers/route-to-remember-adaptive-memory-selection-for-llm-agents-2611.05636"
-},
 "blog:academy.dair.ai/papers/routed-continual-learning-2610.38796": {
 "by": {
 "#017fd49b99": 265,
@@ -1974,9 +1983,18 @@
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://academy.dair.ai/papers/self-improvement-memory-enables-continual-recursive-self-improvement-2611.18856"
 },
+"blog:academy.dair.ai/papers/simplicity-is-enough-react-agents-for-prompt-optimization-2611.36061": {
+"by": {
+"#d9eb6558e0": 135,
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://academy.dair.ai/papers/simplicity-is-enough-react-agents-for-prompt-optimization-2611.36061"
+},
 "blog:academy.dair.ai/papers/small-heads-strong-decisions-a-controlled-study-of-typed-decision-models-2611.15592": {
 "by": {
-"#d9eb6558e0": 146
+"#d9eb6558e0": 156,
+"nl:DAIR.AI": 0
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://academy.dair.ai/papers/small-heads-strong-decisions-a-controlled-study-of-typed-decision-models-2611.15592"
@@ -1999,7 +2017,8 @@
 },
 "blog:academy.dair.ai/papers/test-time-compute-scales-better-with-parallel-agent-teams-2611.09798": {
 "by": {
-"#d9eb6558e0": 184
+"#d9eb6558e0": 185,
+"nl:DAIR.AI": 0
 },
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://academy.dair.ai/papers/test-time-compute-scales-better-with-parallel-agent-teams-2611.09798"
@@ -2020,14 +2039,6 @@
 "first_seen": "2026-11-26T12:59:03.082126+00:00",
 "url": "https://academy.dair.ai/papers/timetravelcontainer-a-live-forking-sandbox-for-stateful-agent-exploration-2611.32255"
 },
-"blog:academy.dair.ai/papers/towards-foundation-decision-models-drex-2611.07854": {
-"by": {
-"#d9eb6558e0": 164,
-"nl:DAIR.AI": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://academy.dair.ai/papers/towards-foundation-decision-models-drex-2611.07854"
-},
 "blog:academy.dair.ai/papers/trustworthy-recursive-self-improvement-with-statistical-guarantees-2611.10787": {
 "by": {
 "#017fd49b99": 61
@@ -2035,12 +2046,28 @@
 "first_seen": "2026-11-13T11:23:15.575808+00:00",
 "url": "https://academy.dair.ai/papers/trustworthy-recursive-self-improvement-with-statistical-guarantees-2611.10787"
 },
+"blog:academy.dair.ai/papers/video-models-are-in-context-learners-2611.40122": {
+"by": {
+"#017fd49b99": 129,
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://academy.dair.ai/papers/video-models-are-in-context-learners-2611.40122"
+},
 "blog:academy.dair.ai/papers/waiting-for-godel-do-self-improving-agents-improve-at-improving-2612.06167": {
 "by": {
 "#017fd49b99": 129
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://academy.dair.ai/papers/waiting-for-godel-do-self-improving-agents-improve-at-improving-2612.06167"
+},
+"blog:academy.dair.ai/papers/where-self-evolving-memory-systems-lose-their-gains-failure-modes-of-the-evoluti-2611.39847": {
+"by": {
+"#017fd49b99": 163,
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://academy.dair.ai/papers/where-self-evolving-memory-systems-lose-their-gains-failure-modes-of-the-evoluti-2611.39847"
 },
 "blog:accounts.multiverseapp.ai/register": {
 "by": {
@@ -2142,13 +2169,6 @@
 "first_seen": "2026-11-11T11:20:16.613564+00:00",
 "url": "https://aiforui.dev/skills"
 },
-"blog:aihorizonforecast.substack.com/p/can-foundation-models-beat-a-tuned": {
-"by": {
-"reddit:1xpgj3y": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://aihorizonforecast.substack.com/p/can-foundation-models-beat-a-tuned"
-},
 "blog:aikido.dev/blog/funding-series-c": {
 "by": {
 "nl:TheSequence": 0
@@ -2226,13 +2246,6 @@
 },
 "first_seen": "2026-11-20T11:59:42.971315+00:00",
 "url": "https://aistudio.google.com/live?model=genie-4"
-},
-"blog:alex.smola.org/posts/50-talking-while-thinking": {
-"by": {
-"reddit:1xpn5pv": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://alex.smola.org/posts/50-talking-while-thinking/"
 },
 "blog:alexwang.ai/posts/associative-memory": {
 "by": {
@@ -2375,7 +2388,7 @@
 },
 "blog:an.dywa.ng/ecc.html": {
 "by": {
-"hn:50762585": 987
+"hn:50762585": 999
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://an.dywa.ng/ecc.html"
@@ -2389,7 +2402,7 @@
 },
 "blog:andonlabs.com/evals/mmm-bench": {
 "by": {
-"hn:50769052": 273
+"hn:50769052": 287
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://andonlabs.com/evals/mmm-bench"
@@ -2480,7 +2493,7 @@
 },
 "blog:anthropic.com/news/joint-statement-cryptography": {
 "by": {
-"hn:50775641": 1136
+"hn:50775641": 1238
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.anthropic.com/news/joint-statement-cryptography"
@@ -2531,16 +2544,6 @@
 "first_seen": "2026-11-10T11:30:29.864126+00:00",
 "url": "https://www.anthropic.com/research/claude-electronics-design"
 },
-"blog:anthropic.com/research/components-of-agent-memory": {
-"by": {
-"#c29be7a000": 9195,
-"hn:50402212": 188,
-"nl:Ben's Bites": 0,
-"nl:The Rundown AI": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.anthropic.com/research/components-of-agent-memory"
-},
 "blog:anthropic.com/research/coordinated-vulnerability-disclosure-timelines": {
 "by": {
 "#d4385f38ab": 41
@@ -2548,18 +2551,13 @@
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
 },
-"blog:anthropic.com/research/how-researchers-use-claude": {
-"by": {
-"hn:50389990": 103
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.anthropic.com/research/how-researchers-use-claude"
-},
 "blog:anthropic.com/research/measuring-capabilities-pacing-frontier": {
 "by": {
 "#00b4752113": 1598,
 "#c29be7a000": 13554,
-"hn:50765700": 184
+"#ce67d2ef64": 16046,
+"hn:50765700": 185,
+"nl:The Rundown AI": 0
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
@@ -2573,26 +2571,12 @@
 "first_seen": "2026-11-26T12:59:03.082126+00:00",
 "url": "https://www.anthropic.com/research/migrating-api-to-rust"
 },
-"blog:anthropic.com/research/redesigning-source-control": {
-"by": {
-"nl:AINews": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.anthropic.com/research/redesigning-source-control"
-},
 "blog:anthropic.com/research/self-replicating-ai": {
 "by": {
 "nl:AI Supremacy": 0
 },
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://www.anthropic.com/research/self-replicating-ai"
-},
-"blog:anthropic.com/research/teaching-ai-to-build-scientific-models": {
-"by": {
-"#c29be7a000": 2783
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models"
 },
 "blog:anthropic.com/research/wellbeing-ai-use": {
 "by": {
@@ -2731,6 +2715,13 @@
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://app.therundown.ai/community/posts/5e864784-bc1c-4070-8b87-93214acd5059?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1203"
 },
+"blog:app.therundown.ai/community/posts/626b8677-65c8-42a9-a3d5-8bb3fdfe9857": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://app.therundown.ai/community/posts/626b8677-65c8-42a9-a3d5-8bb3fdfe9857?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:app.therundown.ai/community/posts/6491b0c8-a0e2-4ad3-b288-7997c268fe24": {
 "by": {
 "nl:The Rundown AI": 0
@@ -2765,6 +2756,13 @@
 },
 "first_seen": "2026-11-23T13:28:28.697466+00:00",
 "url": "https://app.therundown.ai/community/posts/9b8b8a34-b0db-4398-8c6a-b4956842943f?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1123"
+},
+"blog:app.therundown.ai/community/posts/b9122ef3-aa9f-496b-9f3e-9adf94a1973c": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://app.therundown.ai/community/posts/b9122ef3-aa9f-496b-9f3e-9adf94a1973c?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
 },
 "blog:app.therundown.ai/community/posts/ca0e6a2c-ddb1-4a29-a454-4811823ed11d": {
 "by": {
@@ -2906,6 +2904,13 @@
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://app.therundown.ai/guides/microsoft-copilot-home-code-autopilot?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1125"
 },
+"blog:app.therundown.ai/guides/microsoft-copilot-which-version-you-have-at-work": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://app.therundown.ai/guides/microsoft-copilot-which-version-you-have-at-work?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:app.therundown.ai/guides/n8n-nod-personal-agent": {
 "by": {
 "nl:The Rundown AI": 0
@@ -2968,6 +2973,13 @@
 },
 "first_seen": "2026-11-13T11:23:15.575808+00:00",
 "url": "https://app.therundown.ai/live/connect-claude-and-chatgpt-to-everything-the-mcp-masterclass?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1113"
+},
+"blog:app.therundown.ai/live/copilot-at-work-your-next-1-1-in-three-slides": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://app.therundown.ai/live/copilot-at-work-your-next-1-1-in-three-slides?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
 },
 "blog:app.therundown.ai/recordings": {
 "by": {
@@ -3147,7 +3159,7 @@
 },
 "blog:artificialanalysis.ai/models/minimax-m4": {
 "by": {
-"hn:50766453": 75
+"hn:50766453": 76
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://artificialanalysis.ai/models/minimax-m4"
@@ -3329,7 +3341,7 @@
 },
 "blog:axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": {
 "by": {
-"hn:50751970": 405
+"hn:50751970": 409
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
@@ -3386,6 +3398,13 @@
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning?utm_campaign=mrf-utm_source=x&utm_medium=organic_social&utm_campaign=editorial&utm_source=twitter&utm_medium=social&mrfcid=202612026b10294eac0b28341fcae9da"
 },
+"blog:axios.com/2026/12/06/ai-encryption-nsa-slow-down-models": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:babuschk.in/posts/2026-01-25-life-on-claude-nine.html": {
 "by": {
 "hn:50443587": 137
@@ -3393,19 +3412,19 @@
 "first_seen": "2026-11-11T11:20:16.613564+00:00",
 "url": "https://babuschk.in/posts/2026-01-25-life-on-claude-nine.html"
 },
-"blog:backblaze.com/cloud-storage/landing/ad/ai": {
-"by": {
-"nl:AINews": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.backblaze.com/cloud-storage/landing/ad/ai?utm_source=latent_space&amp;utm_medium=podcast&amp;utm_campaign=podcast-promotion-112026"
-},
 "blog:backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did": {
 "by": {
 "hn:50574772": 31
 },
 "first_seen": "2026-11-21T11:34:16.606100+00:00",
 "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did"
+},
+"blog:bair.berkeley.edu/blog/2026/12/03/fcs2": {
+"by": {
+"hn:50782250": 20
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
 },
 "blog:baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers": {
 "by": {
@@ -3449,13 +3468,6 @@
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.baseten.co/blog/announcing-our-series-g/"
 },
-"blog:baseten.co/blog/introducing-serverless-loops": {
-"by": {
-"#b3ba8cc505": 94
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.baseten.co/blog/introducing-serverless-loops"
-},
 "blog:baseten.co/blog/meet-bison-1-and-groundhog-1": {
 "by": {
 "#b3ba8cc505": 331
@@ -3469,6 +3481,13 @@
 },
 "first_seen": "2026-11-29T12:22:02.207712+00:00",
 "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo"
+},
+"blog:bbc.com/news/articles/ckreg03197ygo": {
+"by": {
+"nl:AI Supremacy": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.bbc.com/news/articles/ckreg03197ygo"
 },
 "blog:bbc.com/news/articles/crmp9mppvzro": {
 "by": {
@@ -3514,7 +3533,7 @@
 },
 "blog:bfl.ai/blog/flux-3-1": {
 "by": {
-"hn:50750293": 187,
+"hn:50750293": 188,
 "nl:The Rundown AI": 0
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
@@ -3733,6 +3752,13 @@
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1118"
 },
+"blog:blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates": {
+"by": {
+"hn:50785466": 98
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+},
 "blog:blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval": {
 "by": {
 "#c668b19455": 469
@@ -3796,6 +3822,13 @@
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
 },
+"blog:blog.goose.love/posts/agents-md-benchmarks": {
+"by": {
+"lobsters:l0g9fr": 3
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://blog.goose.love/posts/agents-md-benchmarks/"
+},
 "blog:blog.icml.cc/2026/03/18/on-violations-of-llm-review-policies": {
 "by": {
 "reddit:1xu08e7": 0
@@ -3830,6 +3863,13 @@
 },
 "first_seen": "2026-11-15T11:21:41.282909+00:00",
 "url": "https://blog.redwoodresearch.org/p/astra-covertly-underperforming-on"
+},
+"blog:blog.youtube/news-and-events/youtube-ai-music-artist-protections": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
 },
 "blog:blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership": {
 "by": {
@@ -3886,13 +3926,6 @@
 },
 "first_seen": "2026-11-23T13:28:28.697466+00:00",
 "url": "https://bloomberg.com/news/articles/2026-03-06/oracle-and-openai-end-plans-to-expand-flagship-data-center"
-},
-"blog:bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout": {
-"by": {
-"hn:50394906": 322
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout"
 },
 "blog:bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value": {
 "by": {
@@ -4045,6 +4078,13 @@
 "first_seen": "2026-11-09T11:57:09.927629+00:00",
 "url": "https://www.bloomberg.com/news/newsletters/2026-11-08/apple-explores-turning-siri-ai-into-chatgpt-dots-like-agent-ios-28-shake-up"
 },
+"blog:bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM&utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:bloomberg.com/news/videos/2026-10-09/panmure-warns-ai-bubble-could-burst-by-2028-video": {
 "by": {
 "nl:AI Supremacy": 0
@@ -4135,13 +4175,6 @@
 },
 "first_seen": "2026-11-23T13:28:28.697466+00:00",
 "url": "https://boazbk.github.io/mltheoryseminar/"
-},
-"blog:boson.ai/blog/higgs-realtime-duplex": {
-"by": {
-"reddit:1xpn5pv": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.boson.ai/blog/higgs-realtime-duplex"
 },
 "blog:brave.com/blog/search-api-agentic-payments": {
 "by": {
@@ -4313,13 +4346,6 @@
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.cbc.ca/books/literaryprizes/the-hydrangea-by-adam-keith-johnston-9.7397918"
-},
-"blog:cbc.ca/news/world/university-libraries-ai-data-scraping-bots-9.7408287": {
-"by": {
-"hn:50392499": 137
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.cbc.ca/news/world/university-libraries-ai-data-scraping-bots-9.7408287"
 },
 "blog:cbsn.ws/4sOiMMF": {
 "by": {
@@ -4712,7 +4738,7 @@
 },
 "blog:claude.com/resources/articles/introducing-personal-finance-in-claude": {
 "by": {
-"hn:50754549": 214
+"hn:50754549": 215
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
@@ -4833,6 +4859,13 @@
 },
 "first_seen": "2026-11-14T10:46:34.898037+00:00",
 "url": "https://www.cmpnd.ai/blog/weight-space-programming-dspy.html"
+},
+"blog:cnas.org/publications/reports/sovereign-agents": {
+"by": {
+"hn:50790538": 126
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.cnas.org/publications/reports/sovereign-agents"
 },
 "blog:cnbc.com/2026/04/20/fed-silicon-valley-kevin-warsh.html": {
 "by": {
@@ -5018,10 +5051,17 @@
 },
 "blog:cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html": {
 "by": {
-"hn:50765013": 52
+"hn:50765013": 53
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
+},
+"blog:cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html": {
+"by": {
+"nl:AI Supremacy": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
 },
 "blog:cnn.com/2026/11/12/politics/alice-huang-us-intel-jensen-huang-nvidia": {
 "by": {
@@ -5153,26 +5193,12 @@
 "first_seen": "2026-11-26T12:59:03.082126+00:00",
 "url": "https://commandcode.ai/moat"
 },
-"blog:community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053": {
-"by": {
-"hn:50399569": 94
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053"
-},
 "blog:complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review": {
 "by": {
 "hn:50538303": 328
 },
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"
-},
-"blog:complexsystemspodcast.com/episodes/reading-the-anthropic-s-1-with-zvi-mowshowitz": {
-"by": {
-"hn:50394116": 39
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.complexsystemspodcast.com/episodes/reading-the-anthropic-s-1-with-zvi-mowshowitz/"
 },
 "blog:concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf": {
 "by": {
@@ -5270,7 +5296,7 @@
 },
 "blog:cottageindustry.ai/p/victory-conditions": {
 "by": {
-"hn:50763235": 35
+"hn:50763235": 36
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://cottageindustry.ai/p/victory-conditions"
@@ -5288,13 +5314,6 @@
 },
 "first_seen": "2026-11-16T11:53:48.079836+00:00",
 "url": "https://crates.io/crates/pure-sift"
-},
-"blog:crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update": {
-"by": {
-"hn:50397711": 102
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update"
 },
 "blog:crwv.co/uuGKv": {
 "by": {
@@ -5319,7 +5338,7 @@
 },
 "blog:ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada": {
 "by": {
-"hn:50774533": 81
+"hn:50774533": 82
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
@@ -5689,13 +5708,6 @@
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/"
 },
-"blog:dianetc.com/musings/ari": {
-"by": {
-"#5b042023a3": 265
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://dianetc.com/musings/ari/"
-},
 "blog:discordiareview.com/p/cbc-prize-winning-poem-story-ai-pangram": {
 "by": {
 "#73e79182f1": 1175,
@@ -5757,6 +5769,13 @@
 "first_seen": "2026-11-14T10:46:34.898037+00:00",
 "url": "https://www.domyn.com/blog/training-1t-moe-eu-public-infrastructure-pytorch"
 },
+"blog:doubleai.com/research/gb300-speed-on-b200-hardware": {
+"by": {
+"hn:50792703": 56
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
+},
 "blog:doug.sh/posts/gpu-bars-behind-a-pcie-switch": {
 "by": {
 "hn:50468720": 94
@@ -5788,7 +5807,7 @@
 },
 "blog:drawsolve.com/blog/building-with-ai": {
 "by": {
-"hn:50754860": 873
+"hn:50754860": 883
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://drawsolve.com/blog/building-with-ai"
@@ -5813,13 +5832,6 @@
 },
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://dualverse-ai.github.io/pocketrl/"
-},
-"blog:dubeykartikay.com/posts/ai-agent-rearchitecture-lessons": {
-"by": {
-"nl:AINews": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://dubeykartikay.com/posts/ai-agent-rearchitecture-lessons/"
 },
 "blog:duvo.ai/clarity": {
 "by": {
@@ -5879,14 +5891,14 @@
 },
 "blog:eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance": {
 "by": {
-"hn:50752383": 264
+"hn:50752383": 265
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
 "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
 },
 "blog:echo.ls/dots-cwc": {
 "by": {
-"hn:50768834": 805
+"hn:50768834": 814
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://echo.ls/dots-cwc/"
@@ -6138,13 +6150,6 @@
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://epochal.com/blog/introducing-time-portal?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1125"
 },
-"blog:epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3-trillion-as-major-investors": {
-"by": {
-"hn:50395318": 93
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://epyhia.com/anthropic-ipo-valuation-talks-drop-to-1-3-trillion-as-major-investors"
-},
 "blog:ernie.baidu.com/release/ernie-5-5-flash-preview": {
 "by": {
 "#c29a799240": 91
@@ -6267,7 +6272,7 @@
 },
 "blog:fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo": {
 "by": {
-"hn:50774430": 30
+"hn:50774430": 31
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.fastcompany.com/91653501/homebuilders-land-ai-data-centers-are-paying-more-says-acres-com-ceo"
@@ -6602,13 +6607,6 @@
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/"
 },
-"blog:frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats": {
-"by": {
-"#95453aaacd": 1319
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.frontiermodelforum.org/updates/introducing-the-fmf-jailbreak-rating-framework-for-frontier-cyber-threats/"
-},
 "blog:ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39": {
 "by": {
 "nl:Don't Worry About the Vase (Zvi)": 0,
@@ -6695,7 +6693,7 @@
 },
 "blog:futurism.com/artificial-intelligence/openai-financial-trouble": {
 "by": {
-"hn:50756365": 371
+"hn:50756365": 373
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
@@ -6811,7 +6809,7 @@
 },
 "blog:ghollbeck.github.io/claude-coke-blog": {
 "by": {
-"hn:50779417": 91
+"hn:50779417": 131
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://ghollbeck.github.io/claude-coke-blog/"
@@ -6823,6 +6821,13 @@
 },
 "first_seen": "2026-11-15T11:21:41.282909+00:00",
 "url": "https://giftarticle.ft.com/giftarticle/actions/redeem/e04a0b85-c348-4c38-9a55-56391428975d"
+},
+"blog:gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": {
+"by": {
+"hn:50783703": 1013
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
 },
 "blog:git-aarvin.github.io/mei": {
 "by": {
@@ -6908,13 +6913,6 @@
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/Baseten-Raises-3-Billion-to-Help-Companies-Build-Durable-Intelligence.html"
-},
-"blog:go.meta.me/4kCPcHW": {
-"by": {
-"#a880739ba9": 623
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://go.meta.me/4kCPcHW"
 },
 "blog:go.stripe.global/Redirector.html": {
 "by": {
@@ -7165,14 +7163,14 @@
 },
 "blog:harvardmagazine.com/ai/ai-legal-responsibility": {
 "by": {
-"hn:50765531": 56
+"hn:50765531": 57
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility"
 },
 "blog:hatchery.build/blog/the-bitter-lesson-for-agent-memory": {
 "by": {
-"hn:50779419": 381
+"hn:50779419": 664
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
@@ -7180,7 +7178,7 @@
 "blog:hazyresearch.stanford.edu/blog/2026-11-25-platos-key": {
 "by": {
 "#0775d69933": 4646,
-"hn:50780294": 83
+"hn:50780294": 110
 },
 "first_seen": "2026-11-26T12:59:03.082126+00:00",
 "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
@@ -7205,13 +7203,6 @@
 },
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://www.hetzner.com/ai/inference-api/"
-},
-"blog:hightouch.com/blog/llm-judges-identity-resolution": {
-"by": {
-"hn:50397429": 599
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://hightouch.com/blog/llm-judges-identity-resolution"
 },
 "blog:hntrbrk.com/investigations/amd-china": {
 "by": {
@@ -7272,6 +7263,13 @@
 },
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://hy.tencent.ai/research/hy4-flash"
+},
+"blog:hy.tencent.ai/research/hymath": {
+"by": {
+"hn:50784883": 946
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://hy.tencent.ai/research/hymath?langVersion=en"
 },
 "blog:i.imgur.com/yEhcLtR.jpeg": {
 "by": {
@@ -7342,6 +7340,13 @@
 },
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://www.imdb.com/title/tt8134186/?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1125"
+},
+"blog:inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246": {
+"by": {
+"hn:50790856": 122
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246"
 },
 "blog:insider-gaming.com/microsoft-ai-use-your-gpu": {
 "by": {
@@ -7530,6 +7535,13 @@
 "first_seen": "2026-11-27T12:56:00.159137+00:00",
 "url": "https://janlukas.blog/posts/ai-self-hosting"
 },
+"blog:japannews.yomiuri.co.jp/science-nature/technology/20261018-354306": {
+"by": {
+"hn:50786310": 53
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/"
+},
 "blog:jatorre.github.io/garden": {
 "by": {
 "hn:50415162": 105
@@ -7553,7 +7565,7 @@
 },
 "blog:jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman": {
 "by": {
-"hn:50769329": 42
+"hn:50769329": 43
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman"
@@ -7602,7 +7614,7 @@
 },
 "blog:journals.sagepub.com/doi/10.1177/10949968261487442": {
 "by": {
-"hn:50773867": 144
+"hn:50773867": 154
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
@@ -7628,13 +7640,6 @@
 "first_seen": "2026-11-15T11:21:41.282909+00:00",
 "url": "https://www.justsecurity.org/158956/any-state-ai-safety-cooperation-legal/"
 },
-"blog:kadoa.com/companies/insights/ai-selloff-perspective": {
-"by": {
-"hn:50401029": 101
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
-},
 "blog:kaggle.com/benchmarks/deepmind/hfe/leaderboard": {
 "by": {
 "#6e10543f99": 1047
@@ -7656,16 +7661,9 @@
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://kernel.dev/blog/why-is-gemini-4-carbon-taking-so-long/"
 },
-"blog:kevinpl07.github.io/weight-patching": {
-"by": {
-"reddit:1xpq7nq": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://kevinpl07.github.io/weight-patching/#vision"
-},
 "blog:kidger.site/thoughts/just-know-stuff": {
 "by": {
-"hn:50773386": 102
+"hn:50773386": 108
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://kidger.site/thoughts/just-know-stuff/"
@@ -7687,7 +7685,7 @@
 },
 "blog:koody.co.uk/us-markets/google-antigravity-gemini-quota-reset": {
 "by": {
-"hn:50780801": 26
+"hn:50780801": 39
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset"
@@ -7736,7 +7734,7 @@
 },
 "blog:latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors": {
 "by": {
-"hn:50777949": 188
+"hn:50777949": 204
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
@@ -7770,6 +7768,13 @@
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://lefttosolve.com/papers/wanted"
 },
+"blog:lemire.me/blog/2026/12/05/smaller-teams-will-win": {
+"by": {
+"hn:50776770": 22
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/"
+},
 "blog:lennysnewsletter.com/p/how-ramp-builds-product": {
 "by": {
 "nl:Ben's Bites": 0
@@ -7793,7 +7798,7 @@
 },
 "blog:lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals": {
 "by": {
-"hn:50777628": 371
+"hn:50777628": 403
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals"
@@ -8012,13 +8017,6 @@
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://lspace.beehiiv.com/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot"
-},
-"blog:lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/controlling_biology_-_fabian_theis_helmholtz_munich_1": {
-"by": {
-"nl:Latent Space (non-AINews)": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/controlling_biology_-_fabian_theis_helmholtz_munich_1"
 },
 "blog:lucidml.ai/dashboard/minidemo": {
 "by": {
@@ -8284,6 +8282,13 @@
 "first_seen": "2026-11-09T11:57:09.927629+00:00",
 "url": "https://megaspeed.ai/company.html"
 },
+"blog:memoket.ai/discount/RUNDOWN": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://memoket.ai/discount/RUNDOWN?redirect=%2Fproducts%2Fmemoket-gem&utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:mercor.com/apex/open-world-engineer-leaderboard": {
 "by": {
 "#c912c467ec": 790
@@ -8490,7 +8495,7 @@
 },
 "blog:microsoft.ai/news/mai-transcribe-2-5": {
 "by": {
-"hn:50780836": 264
+"hn:50780836": 422
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
@@ -8555,7 +8560,7 @@
 },
 "blog:mistral.ai/news/mistral-crash-dynamics": {
 "by": {
-"hn:50745806": 176,
+"hn:50745806": 177,
 "nl:The Rundown AI": 0
 },
 "first_seen": "2026-12-04T04:41:13.640190+00:00",
@@ -8570,7 +8575,7 @@
 },
 "blog:mistral.ai/products/vibe": {
 "by": {
-"hn:50774578": 433
+"hn:50774578": 486
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://mistral.ai/products/vibe/"
@@ -8950,7 +8955,7 @@
 },
 "blog:noemamag.com/intellectual-debt-after-generative-ai": {
 "by": {
-"hn:50757517": 705
+"hn:50757517": 724
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
@@ -9005,13 +9010,6 @@
 },
 "first_seen": "2026-11-10T11:30:29.864126+00:00",
 "url": "https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor"
-},
-"blog:nousresearch.com/arete": {
-"by": {
-"#735edfd17d": 9741
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "http://nousresearch.com/arete"
 },
 "blog:novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist": {
 "by": {
@@ -9553,7 +9551,7 @@
 },
 "blog:oleksgorpynich.com/blog/claude-drone": {
 "by": {
-"hn:50778976": 225
+"hn:50778976": 321
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://oleksgorpynich.com/blog/claude-drone"
@@ -9860,18 +9858,11 @@
 "blog:openai.com/index/joint-statement-recent-advances-cryptography": {
 "by": {
 "hn:50775658": 90,
-"hn:50775706": 24
+"hn:50775706": 24,
+"nl:The Rundown AI": 0
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-},
-"blog:openai.com/index/measuring-how-ai-agents-handle-wet-lab-science": {
-"by": {
-"#00b4752113": 867,
-"#95453aaacd": 3081
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/"
 },
 "blog:openai.com/index/openai-aws-reinvent-2026": {
 "by": {
@@ -10068,14 +10059,6 @@
 },
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://opencode.ai/product/browse"
-},
-"blog:openreview.net/forum": {
-"by": {
-"#98fd1b45e0": 965,
-"reddit:1xpu1eq": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://openreview.net/forum?id=Z7KsI5zMPz"
 },
 "blog:openrouter.ai/amazon/ergo-1.0": {
 "by": {
@@ -10310,13 +10293,6 @@
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://www.perplexity.ai/en-GB/hub/blog/self-improving-skills"
 },
-"blog:perplexity.ai/en-GB/hub/blog/teammates-are-agents-for-complex-ongoing-work": {
-"by": {
-"hn:50395866": 64
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.perplexity.ai/en-GB/hub/blog/teammates-are-agents-for-complex-ongoing-work"
-},
 "blog:perplexity.ai/hub/blog/escaping-space-part-ii": {
 "by": {
 "#35becc2153": 99,
@@ -10353,13 +10329,6 @@
 },
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/"
-},
-"blog:phoronix.com/news/OpenAI-948-Linux-LPE-Bugs": {
-"by": {
-"hn:50391804": 34
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.phoronix.com/news/OpenAI-948-Linux-LPE-Bugs"
 },
 "blog:pietromiotti.com/latest/maya-site": {
 "by": {
@@ -10409,13 +10378,6 @@
 },
 "first_seen": "2026-11-12T11:39:15.708214+00:00",
 "url": "https://plaid.com/customer-stories/openai/?utm_source=RundownAI&utm_medium=PaidNewsletter&utm_campaign=RundownAI_Paid_Newsletter_Ad_Buy&utm_content=OpenAICS"
-},
-"blog:planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai": {
-"by": {
-"hn:50397994": 376
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai"
 },
 "blog:platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2": {
 "by": {
@@ -10557,12 +10519,12 @@
 "first_seen": "2026-11-26T12:59:03.082126+00:00",
 "url": "http://polymarket.com/compute"
 },
-"blog:polymarket.com/event/anthropic-ipo-by": {
+"blog:postquantum.com/quantum-computing/quantum-ai-data-centers-space": {
 "by": {
-"nl:AINews": 0
+"hn:50789257": 117
 },
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://polymarket.com/event/anthropic-ipo-by"
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/"
 },
 "blog:posttrainbench.com/traces": {
 "by": {
@@ -10655,14 +10617,6 @@
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://protocolis.co/paper/"
 },
-"blog:psi.inc/research/aaronson-ambainis": {
-"by": {
-"#00b4752113": 1477,
-"nl:The Rundown AI": 0
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://psi.inc/research/aaronson-ambainis/"
-},
 "blog:pub.sakana.ai/auto-disco-ls": {
 "by": {
 "#98fd1b45e0": 230
@@ -10679,10 +10633,9 @@
 },
 "blog:pwn.ai/blog/firecracker-escape": {
 "by": {
-"hn:50397219": 288,
 "lobsters:wzz4u3": 6
 },
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
 "url": "https://pwn.ai/blog/firecracker-escape"
 },
 "blog:pwn.ai/upload2shell": {
@@ -10958,13 +10911,6 @@
 "first_seen": "2026-11-10T11:30:29.864126+00:00",
 "url": "https://research.meta.ai/blog/muse-ember?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1110"
 },
-"blog:research.meta.ai/blog/specialized-models-for-muse-and-metaai": {
-"by": {
-"#851b7e0b64": 4474
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai"
-},
 "blog:researchgate.net/publication/216813528_From_Image_Parsing_to_Painterly_Rendering": {
 "by": {
 "nl:AINews": 0
@@ -11028,13 +10974,6 @@
 },
 "first_seen": "2026-11-27T12:56:00.159137+00:00",
 "url": "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1127"
-},
-"blog:reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06": {
-"by": {
-"hn:50395933": 109
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/"
 },
 "blog:reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01": {
 "by": {
@@ -11122,6 +11061,14 @@
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
 },
+"blog:reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06": {
+"by": {
+"hn:50787397": 389,
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:revscope.co/blog/search-seo-geo-2026": {
 "by": {
 "hn:50540178": 710
@@ -11173,7 +11120,7 @@
 },
 "blog:roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612": {
 "by": {
-"hn:50778581": 65
+"hn:50778581": 74
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612"
@@ -11798,7 +11745,7 @@
 },
 "blog:spectrum.ieee.org/anthropic-ipo-security": {
 "by": {
-"hn:50764475": 404
+"hn:50764475": 408
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://spectrum.ieee.org/anthropic-ipo-security"
@@ -11998,6 +11945,13 @@
 },
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!0iBY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f3277f4-5f4d-41d4-a445-f1fd3d308634_624x528.png"
+},
+"blog:substackcdn.com/image/fetch/$s_!135K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbd37711-003f-4523-ad48-84e75da478ff_1855x871.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!135K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcbd37711-003f-4523-ad48-84e75da478ff_1855x871.png"
 },
 "blog:substackcdn.com/image/fetch/$s_!14nm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12cc795b-6e9a-4bea-a7e9-546944708846_1100x1214.gif": {
 "by": {
@@ -12692,6 +12646,13 @@
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!Rrhx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F86ec22ba-abc6-4b8a-a42e-7de153cf9fdb_1100x860.gif"
 },
+"blog:substackcdn.com/image/fetch/$s_!Rujf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6f6edf0-0c7a-49a8-8c4e-8f4b8f155fa3_1971x814.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!Rujf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6f6edf0-0c7a-49a8-8c4e-8f4b8f155fa3_1971x814.png"
+},
 "blog:substackcdn.com/image/fetch/$s_!SDTg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff42f007a-abcc-4037-a69b-2e8f4a8b6b2c_1984x1201.png": {
 "by": {
 "nl:DAIR.AI": 0
@@ -12902,6 +12863,13 @@
 "first_seen": "2026-11-15T11:21:41.282909+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!Xh0j!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2f82590-ac58-4635-8718-cc8d45712a99_1200x675.jpeg"
 },
+"blog:substackcdn.com/image/fetch/$s_!Y0S5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae4af4ac-3bb3-4e28-8f40-43a6d70e12b1_1850x784.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!Y0S5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae4af4ac-3bb3-4e28-8f40-43a6d70e12b1_1850x784.png"
+},
 "blog:substackcdn.com/image/fetch/$s_!Y4nv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa631ad80-50d5-45cc-a360-426663248df9_720x873.jpeg": {
 "by": {
 "nl:AI Supremacy": 0
@@ -12992,6 +12960,13 @@
 },
 "first_seen": "2026-11-22T11:48:37.802992+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!_riu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91280b3e-fa82-4ec5-9f9e-d51723711f11_1490x1164.png"
+},
+"blog:substackcdn.com/image/fetch/$s_!_v78!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde00d6c9-a753-4d1c-be3c-daab04dee2a2_1200x900.jpeg": {
+"by": {
+"nl:AI Supremacy": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!_v78!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde00d6c9-a753-4d1c-be3c-daab04dee2a2_1200x900.jpeg"
 },
 "blog:substackcdn.com/image/fetch/$s_!a22F!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9feb67e-d790-44f8-8bc1-f1f3057fb185_783x461.png": {
 "by": {
@@ -13210,6 +13185,13 @@
 "first_seen": "2026-11-15T11:21:41.282909+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!g2_K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb9f5b177-bdf9-4761-aecc-c18f02b300eb_499x680.png"
 },
+"blog:substackcdn.com/image/fetch/$s_!gAdV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9fc15a4-3087-4999-aed6-d959604c5bd4_1728x810.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!gAdV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9fc15a4-3087-4999-aed6-d959604c5bd4_1728x810.png"
+},
 "blog:substackcdn.com/image/fetch/$s_!gDGr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d65537f-3554-44f6-a096-5948815a593b_1760x634.png": {
 "by": {
 "nl:Last Week in AI": 0
@@ -13244,6 +13226,13 @@
 },
 "first_seen": "2026-11-20T11:59:42.971315+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!glNi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2bcbbfc-f6a7-4f19-9217-0a1b51c9afa3_1100x1079.gif"
+},
+"blog:substackcdn.com/image/fetch/$s_!gn_m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5eb1fae-8e51-4803-9103-b0e944c6d4c8_2001x1055.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!gn_m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5eb1fae-8e51-4803-9103-b0e944c6d4c8_2001x1055.png"
 },
 "blog:substackcdn.com/image/fetch/$s_!hD5Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c033430-5d1b-4434-a973-99b946712710_1100x904.gif": {
 "by": {
@@ -13286,6 +13275,13 @@
 },
 "first_seen": "2026-11-20T11:59:42.971315+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!hrHT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba34b5ad-95e5-46aa-9794-383b9126729a_1100x756.gif"
+},
+"blog:substackcdn.com/image/fetch/$s_!hsji!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88d1608d-d97e-41db-9550-2753a4f0629a_2000x926.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!hsji!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88d1608d-d97e-41db-9550-2753a4f0629a_2000x926.png"
 },
 "blog:substackcdn.com/image/fetch/$s_!hx5n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3acc63c0-0250-4d42-ac1f-d0b9191a19b0_2043x941.png": {
 "by": {
@@ -13454,6 +13450,13 @@
 },
 "first_seen": "2026-11-18T12:04:02.550789+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!mQyp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc5dcf94-3f2f-4aed-af23-be89d4406e2e_1261x1112.png"
+},
+"blog:substackcdn.com/image/fetch/$s_!mUhC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F402d2ee6-c29b-4bec-9acb-45debe243903_1260x720.png": {
+"by": {
+"nl:AI Supremacy": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!mUhC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F402d2ee6-c29b-4bec-9acb-45debe243903_1260x720.png"
 },
 "blog:substackcdn.com/image/fetch/$s_!mYks!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F773e26c3-494d-4634-b08f-4474762384db_4096x2731.jpeg": {
 "by": {
@@ -13672,6 +13675,13 @@
 "first_seen": "2026-11-23T13:28:28.697466+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!ucoY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F67a7d1a8-66fd-457b-9e82-04d7b6b5183c_1200x1193.jpeg"
 },
+"blog:substackcdn.com/image/fetch/$s_!us5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6fc01e6-5a7b-45eb-a574-68cb46be866d_884x389.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!us5m!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6fc01e6-5a7b-45eb-a574-68cb46be866d_884x389.png"
+},
 "blog:substackcdn.com/image/fetch/$s_!v2s8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37372d69-044e-4482-be82-0fae74a2582a_1920x1080.png": {
 "by": {
 "nl:DAIR.AI": 0
@@ -13840,6 +13850,13 @@
 "first_seen": "2026-11-27T12:56:00.159137+00:00",
 "url": "https://substackcdn.com/image/fetch/$s_!z9Tv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f334ba1-9bef-404b-94a6-a8f42546d1bd_1404x1486.png"
 },
+"blog:substackcdn.com/image/fetch/$s_!zCQS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74e8327a-c49d-4077-9ba9-86af4b20dc68_1250x427.png": {
+"by": {
+"nl:DAIR.AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://substackcdn.com/image/fetch/$s_!zCQS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F74e8327a-c49d-4077-9ba9-86af4b20dc68_1250x427.png"
+},
 "blog:substackcdn.com/image/fetch/$s_!zTdz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F192a3f76-f277-43f7-b439-21d97b54a243_886x1137.png": {
 "by": {
 "nl:Don't Worry About the Vase (Zvi)": 0
@@ -13980,6 +13997,13 @@
 },
 "first_seen": "2026-11-30T14:11:45.553429+00:00",
 "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical"
+},
+"blog:tech.therundown.ai/p/banks-have-a-dirty-little-data-sharing-secret": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://tech.therundown.ai/p/banks-have-a-dirty-little-data-sharing-secret?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
 },
 "blog:tech.therundown.ai/p/big-tech-sues-to-save-the-feed": {
 "by": {
@@ -14349,13 +14373,6 @@
 "first_seen": "2026-11-14T10:46:34.898037+00:00",
 "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus"
 },
-"blog:techradar.com/computing/gpu/amd-ceo-enrages-gamers-by-saying-its-now-a-data-center-first-company-and-predicts-pc-sales-will-plummet-by-a-double-digit-percentage-in-2027": {
-"by": {
-"hn:50396819": 35
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.techradar.com/computing/gpu/amd-ceo-enrages-gamers-by-saying-its-now-a-data-center-first-company-and-predicts-pc-sales-will-plummet-by-a-double-digit-percentage-in-2027"
-},
 "blog:techspot.com/news/114532-chicago-schools-tell-google-they-can-live-without.html": {
 "by": {
 "hn:50476586": 90
@@ -14425,13 +14442,6 @@
 },
 "first_seen": "2026-11-27T12:56:00.159137+00:00",
 "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/"
-},
-"blog:theainewsreport.com/2026-11-06-hn-agentic-setups-counted.html": {
-"by": {
-"hn:50394444": 29
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://theainewsreport.com/2026-11-06-hn-agentic-setups-counted.html"
 },
 "blog:theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391": {
 "by": {
@@ -14512,7 +14522,7 @@
 },
 "blog:theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off": {
 "by": {
-"hn:50760716": 268
+"hn:50760716": 272
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off"
@@ -14774,7 +14784,7 @@
 },
 "blog:thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good": {
 "by": {
-"hn:50780151": 20
+"hn:50780151": 23
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://thereader.mitpress.mit.edu/six-experts-on-reclaiming-ai-for-the-public-good/"
@@ -14792,6 +14802,13 @@
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+},
+"blog:therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.therundown.ai/articles/ai-discoveries-trigger-big-tech-encryption-alarm?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
 },
 "blog:therundown.ai/articles/ai-finds-a-security-hole-in-70-of-the-web": {
 "by": {
@@ -15067,6 +15084,13 @@
 "first_seen": "2026-11-11T11:20:16.613564+00:00",
 "url": "https://www.therundown.ai/tools/firefly-studio?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1111"
 },
+"blog:therundown.ai/tools/flux-3-1-image": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.therundown.ai/tools/flux-3-1-image?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:therundown.ai/tools/gemini-4-carbon": {
 "by": {
 "nl:The Rundown AI": 0
@@ -15116,6 +15140,13 @@
 "first_seen": "2026-11-23T13:28:28.697466+00:00",
 "url": "https://www.therundown.ai/tools/inkling-2-mini?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1123"
 },
+"blog:therundown.ai/tools/juice-1": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.therundown.ai/tools/juice-1?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
+},
 "blog:therundown.ai/tools/mai-image-2-7": {
 "by": {
 "nl:The Rundown AI": 0
@@ -15129,6 +15160,13 @@
 },
 "first_seen": "2026-11-11T11:20:16.613564+00:00",
 "url": "https://www.therundown.ai/tools/minimax-h3-image?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1111"
+},
+"blog:therundown.ai/tools/minimax-m4": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.therundown.ai/tools/minimax-m4?utm_source=therundownai.beehiiv.com&utm_medium=newsletter&utm_campaign=rundown-1207"
 },
 "blog:therundown.ai/tools/muse": {
 "by": {
@@ -15311,6 +15349,13 @@
 },
 "first_seen": "2026-12-03T02:53:54.258352+00:00",
 "url": "https://therundownai.beehiiv.com/p/the-ai-slowdown-round-2"
+},
+"blog:therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai": {
+"by": {
+"nl:The Rundown AI": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
 },
 "blog:therundownai.beehiiv.com/p/three-xai-founders-want-ai-to-predict-the-future": {
 "by": {
@@ -15686,13 +15731,6 @@
 "first_seen": "2026-11-12T11:39:15.708214+00:00",
 "url": "https://tines.com/3b?utm_source=rundown-ai&utm_medium=paid_media&utm_content=newsletter-nov-12-new-tools&utm_term=3b-practitioner"
 },
-"blog:tinyfish.ai/blog/inside-tinyresearch": {
-"by": {
-"hn:50389479": 22
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://www.tinyfish.ai/blog/inside-tinyresearch"
-},
 "blog:tisonkun.io/posts/ai-repair-program": {
 "by": {
 "hn:50517657": 43
@@ -15748,13 +15786,6 @@
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://www.together.ai/models/step-5"
-},
-"blog:togetherai.link/R7BKfl7": {
-"by": {
-"#5e599a6b9a": 43
-},
-"first_seen": "2026-11-07T10:33:43.491692+00:00",
-"url": "https://togetherai.link/R7BKfl7"
 },
 "blog:tomshardware.com/pc-components/gpus/techie-turns-usd2-500-cmp-170hx-8gb-mining-card-into-a-full-fat-a100-80gb-with-voltage-glitching-carefully-blowing-onboard-fuses-to-unlock-entire-vram-and-shader-modules": {
 "by": {
@@ -15842,7 +15873,7 @@
 },
 "blog:tornikeo.com/your-attention-costs-100k": {
 "by": {
-"hn:50772169": 1173
+"hn:50772169": 1260
 },
 "first_seen": "2026-12-05T12:25:31.974550+00:00",
 "url": "https://tornikeo.com/your-attention-costs-100k/"
@@ -16025,6 +16056,13 @@
 "first_seen": "2026-11-15T11:21:41.282909+00:00",
 "url": "https://unusualwhales.com/news/commerce-approved-nvidia-chip-sales-china-companies-nyt"
 },
+"blog:ussc.gov/sites/default/files/pdf/training/annual-national-training-seminar/2018/Emerging_Tech_Bitcoin_Crypto.pdf": {
+"by": {
+"nl:AI Supremacy": 0
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.ussc.gov/sites/default/files/pdf/training/annual-national-training-seminar/2018/Emerging_Tech_Bitcoin_Crypto.pdf"
+},
 "blog:ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf": {
 "by": {
 "hn:50740535": 297
@@ -16087,6 +16125,13 @@
 },
 "first_seen": "2026-11-25T13:20:05.542572+00:00",
 "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/"
+},
+"blog:vectoral.com/blog/llm-honeypot-network": {
+"by": {
+"hn:50787125": 111
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://vectoral.com/blog/llm-honeypot-network"
 },
 "blog:venturebeat.com/security/openais-pre-release-gpt-6-2-astra-was-easier-to-jailbreak-than-its-predecessor-uk-government-testers-found": {
 "by": {
@@ -16165,6 +16210,13 @@
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html"
+},
+"blog:vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html": {
+"by": {
+"hn:50792109": 104
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
 },
 "blog:vivekchopra.com/posts/tao-of-coding-with-agent-harnesses": {
 "by": {
@@ -16606,6 +16658,13 @@
 "first_seen": "2026-11-12T11:39:15.708214+00:00",
 "url": "https://www.wsj.com/tech/ai/ai-companies-play-cat-and-mouse-with-secret-stealing-spies-160eec6b"
 },
+"blog:wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56": {
+"by": {
+"hn:50759372": 63
+},
+"first_seen": "2026-12-07T13:58:59.582290+00:00",
+"url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+},
 "blog:wsj.com/tech/ai/nvidias-days-as-an-open-checkbook-for-the-ai-economy-are-numbered-90c7b388": {
 "by": {
 "hn:50513876": 38
@@ -16695,7 +16754,7 @@
 },
 "blog:xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa": {
 "by": {
-"hn:50775498": 58
+"hn:50775498": 60
 },
 "first_seen": "2026-12-06T12:22:14.449028+00:00",
 "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/"
