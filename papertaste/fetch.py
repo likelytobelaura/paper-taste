@@ -255,7 +255,7 @@ def fetch_feed(src, since):
         published = parse_date(date)
         if not published or published < since or not link:
             continue
-        items.append(_blog_item(src, title, link.strip(), published, desc, body))
+        items.append(_blog_item(src, title, urllib.parse.urljoin(src["url"], link.strip()), published, desc, body))
     return items
 
 

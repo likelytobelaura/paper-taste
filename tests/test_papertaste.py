@@ -89,6 +89,16 @@ class FetchTest(unittest.TestCase):
         with mock.patch.object(fetch, "http_get", return_value=ATOM):
             self.assertEqual(fetch.fetch_feed(self.src, since)[0]["url"], "https://ex.org/c")
 
+    def test_relative_links_are_resolved(self):
+        rel_rss = RSS.replace(b"https://ex.org/a", b"/a")
+        with mock.patch.object(fetch, "http_get", return_value=rel_rss):
+            items = fetch.fetch_feed(self.src, NOW - timedelta(days=7))
+        self.assertEqual(items[0]["url"], "https://ex.org/a")
+        rel_atom = ATOM.replace(b"https://ex.org/c", b"/c")
+        with mock.patch.object(fetch, "http_get", return_value=rel_atom):
+            items = fetch.fetch_feed(self.src, NOW - timedelta(days=7))
+        self.assertEqual(items[0]["url"], "https://ex.org/c")
+
     def test_broken_feed_is_repaired(self):
         broken = RSS.replace(b"&amp;", b"&")
         with mock.patch.object(fetch, "http_get", return_value=broken):
